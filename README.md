@@ -79,12 +79,11 @@ GTED/
 
 ## Citation
 ```bibtex
-@inproceedings{liu2025generalized,
-title={Generalized Tree Edit Distance ({GTED}): A Faithful Evaluation Metric for Statement Autoformalization},
-author={Yuntian Liu and Tao Zhu and Xiaoyang Liu and Yu Chen and Liu ZhaoXuan and Guo qingfeng and Jiashuo Zhang and Kangjie Bao and Tao Luo},
-booktitle={2nd AI for Math Workshop @ ICML 2025},
-year={2025},
-url={https://openreview.net/forum?id=824rq5iguB}
+@article{liu2025gted,
+  title={Generalized Tree Edit Distance ({GTED}): A Faithful Evaluation Metric for Statement Autoformalization},
+  author={Yuntian Liu and Tao Zhu and Xiaoyang Liu and Yu Chen and Zhaoxuan Liu and Qingfeng Guo and Jiashuo Zhang and Kangjie Bao and Tao Luo},
+  journal={arXiv preprint arXiv:2507.07399},
+  year={2025}
 }
 ```
 
